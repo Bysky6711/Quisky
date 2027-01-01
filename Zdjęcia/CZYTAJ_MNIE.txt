@@ -1,0 +1,3 @@
+Zdjęcia pobrano z Wikimedia Commons przez API. Każdy plik ma odnośnik do źródła, nazwisko autora i nazwę licencji w attribution.csv. Licencje poszczególnych fotografii i ilustracji mogą różnić się warunkami atrybucji; sprawdź wpis dla pliku przed dalszą publikacją.
+
+Zestaw po uzupelnieniu: 520 zdjec. Kategorie logo, owoce i youtube maja po 50 plikow; warzywa ma 40. Dodane materialy YouTube przedstawiaja polskie kanaly i wydarzenia. Szczegoly licencji i autorow znajduja sie w attribution.csv.
